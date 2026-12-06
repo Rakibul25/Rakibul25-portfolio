@@ -1,58 +1,251 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="https://rakibul25.github.io/Rakibul25-portfolio/">
-
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="rakib">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>Rakibul Islam</title>
-  <link rel="manifest" href="manifest.json">
-
-  <script>
-    // The value below is injected by flutter build, do not touch.
-    var serviceWorkerVersion = "205780775";
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rakibul Islam · Mobile Engineer &amp; Team Lead, Dhaka</title>
+  <meta name="description" content="Rakibul Islam is a Software Engineer and Mobile Team Lead in Dhaka. 3.5+ years building Flutter and native Android products for ticketing, booking, POS and CRM, in production with 20+ businesses worldwide.">
+  <meta name="theme-color" content="#f3efe7">
+  <meta property="og:title" content="Rakibul Islam · Mobile Engineer & Team Lead">
+  <meta property="og:description" content="Flutter and native Android products in production with 20+ businesses worldwide.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rakibul Islam",
+    "jobTitle": "Software Engineer and Mobile Team Lead",
+    "worksFor": { "@type": "Organization", "name": "Codeware Ltd" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
+    "sameAs": ["https://github.com/Rakibul25", "https://www.linkedin.com/in/rakibul-islam-9078b1187/"]
+  }
   </script>
-  <!-- This script adds the flutter initialization JS code -->
-  <script src="flutter.js" defer></script>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+      document.documentElement.classList.add('js');
+    })();
+  </script>
 </head>
 <body>
-  <script>
-    window.addEventListener('load', function(ev) {
-      // Download main.dart.js
-      _flutter.loader.loadEntrypoint({
-        serviceWorker: {
-          serviceWorkerVersion: serviceWorkerVersion,
-        }
-      }).then(function(engineInitializer) {
-        return engineInitializer.initializeEngine();
-      }).then(function(appRunner) {
-        return appRunner.runApp();
-      });
-    });
-  </script>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar" id="top">
+    <div class="wrap bar-inner">
+      <a class="mark" href="#top">Rakibul Islam</a>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="bar-right">
+        <span class="clock mono" aria-label="Local time in Dhaka"><span id="clock">--:--</span> Dhaka</span>
+        <button class="txt-btn mono" id="theme" type="button" aria-label="Switch between light and dark theme">Theme</button>
+        <a class="txt-btn mono cv" href="https://drive.google.com/file/d/1UXehz6KqQdgjy03X8_ATK-Y42Bt8A2SX/view?usp=sharing" target="_blank" rel="noopener">CV ↗</a>
+        <button class="txt-btn mono menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="mono label rise">Software Engineer · Mobile Team Lead</p>
+        <h1 class="rise">I lead the <em>mobile app team</em> behind products that businesses run on.</h1>
+        <div class="hero-foot rise">
+          <p class="intro">At Codeware Ltd in Dhaka I lead the mobile app team of four, shipping Flutter and native Android apps for ticketing, booking, POS and CRM. The products are in production with 20+ businesses around the world. One of them is a single bus ticketing product, covering ticket booking and complete business management, live at 17 companies.</p>
+          <dl class="facts">
+            <div><dt class="mono">Experience</dt><dd>3.5+ years</dd></div>
+            <div><dt class="mono">Products shipped</dt><dd>6+</dd></div>
+            <div><dt class="mono">In production with</dt><dd>20+ businesses</dd></div>
+            <div><dt class="mono">Team</dt><dd>4 developers</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="sec" id="about">
+      <div class="wrap grid">
+        <h2 class="head mono"><span class="no">01</span> About</h2>
+        <div class="body">
+          <p class="big">I joined Codeware in 2023 as a junior engineer building native Android apps, took part in the team's move to Flutter, and now lead the mobile app team from requirements to store release.</p>
+          <p>Flutter is my home turf, with native Java and Kotlin where a product needs it. I work with REST, GraphQL, sockets, Firebase and payment gateways, and I add AI features using Google ML Kit on device and Grok and Google AI models behind a TypeScript gateway.</p>
+          <p>I work with clients on requirements and turn them into scope and estimates. I plan features directly with the backend team, shaping the APIs and flows so they work well in the mobile app and the front end. I also teach Flutter and Dart at CW Skills.</p>
+          <figure class="portrait" id="portrait" hidden>
+            <img src="assets/photo.jpg" alt="Rakibul Islam">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="sec" id="experience">
+      <div class="wrap grid">
+        <h2 class="head mono"><span class="no">02</span> Experience</h2>
+        <div class="body">
+          <article class="job">
+            <div class="when mono">Jan 2025 — Present</div>
+            <div>
+              <h3>Software Engineer, Mobile App Team Lead</h3>
+              <p class="org">Codeware Ltd, Dhaka</p>
+              <ul>
+                <li>Lead a team of four developers building Flutter and native Android products on Android and iOS, from requirements to store release.</li>
+                <li>Lead the mobile team on a single bus ticketing product, covering ticket booking and complete business management, used by 17 live companies worldwide, and a hotel booking product used by 3+ live businesses, plus omni-channel and CRM apps.</li>
+                <li>Developed the flight booking and service provider apps as a mobile developer.</li>
+                <li>Lead requirement discussions with international clients, turning business needs into clear scope, tasks and estimates.</li>
+                <li>Plan features directly with the backend team, shaping APIs and flows so they work well in the mobile app and front end.</li>
+                <li>Run technical discussions, code reviews and release planning, and coordinate with the design team.</li>
+                <li>Integrate payment gateways including bKash, SSLCommerz, Stripe, Apple Pay and Google Pay, plus local gateways across Africa, Europe and Mexico.</li>
+                <li>Add AI features with Google ML Kit on device, and Grok and Google AI models through a TypeScript gateway on Cloudflare.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="when mono">Oct 2025 — Present</div>
+            <div>
+              <h3>Flutter Instructor</h3>
+              <p class="org">CW Skills, part-time</p>
+              <ul>
+                <li>Teach Dart and Flutter, from fundamentals to building complete apps.</li>
+                <li>Guide students through state management, API integration and app structure.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="when mono">Jun 2023 — Jan 2025</div>
+            <div>
+              <h3>Junior Software Engineer</h3>
+              <p class="org">Codeware Ltd, Dhaka</p>
+              <ul>
+                <li>Built native Android apps in Java and Kotlin, including several types of POS applications.</li>
+                <li>Took part in the team's move from native Android to Flutter and built features for client apps.</li>
+                <li>Integrated REST and GraphQL APIs, Firebase and local storage. Promoted to Software Engineer in January 2025.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="sec" id="work">
+      <div class="wrap grid">
+        <h2 class="head mono"><span class="no">03</span> Selected work</h2>
+        <div class="body">
+          <p class="note">Most of these are client products with private access, so each entry says what the product does and my part in it.</p>
+          <ol class="index">
+            <li class="row">
+              <span class="n mono">01</span>
+              <div class="what"><h3>Bus Ticketing Platform</h3><p>One product covering bus ticket booking and complete business management, used by companies around the world. Includes the customer app for searching routes and booking tickets, with payment gateways across Bangladesh, Africa, Europe and Mexico.</p></div>
+              <div class="meta mono"><b>17 live companies</b>Mobile lead · Flutter, Android, iOS</div>
+            </li>
+            <li class="row">
+              <span class="n mono">02</span>
+              <div class="what"><h3>Hotel Booking Platform</h3><p>Hotel search and booking in production with several businesses, built around the client's requirements.</p></div>
+              <div class="meta mono"><b>3+ live businesses</b>Mobile lead · Flutter, Android, iOS</div>
+            </li>
+            <li class="row">
+              <span class="n mono">03</span>
+              <div class="what"><h3>Flight Booking App</h3><p>Flight search and booking on Android and iOS.</p></div>
+              <div class="meta mono">Developer · Flutter, Android, iOS</div>
+            </li>
+            <li class="row">
+              <span class="n mono">04</span>
+              <div class="what"><h3>Omni-Channel App</h3><p>Brings customer conversations from several channels into one place, in real time over sockets.</p></div>
+              <div class="meta mono">Mobile lead · Flutter, Sockets</div>
+            </li>
+            <li class="row">
+              <span class="n mono">05</span>
+              <div class="what"><h3>CRM App</h3><p>A mobile customer relationship management app, taken from requirements to delivery by the mobile team.</p></div>
+              <div class="meta mono">Mobile lead · Flutter, Android, iOS</div>
+            </li>
+            <li class="row">
+              <span class="n mono">06</span>
+              <div class="what"><h3>Service Provider App</h3><p>The mobile app for a service provider platform, on Android and iOS.</p></div>
+              <div class="meta mono">Developer · Flutter, Android, iOS</div>
+            </li>
+            <li class="row">
+              <span class="n mono">07</span>
+              <div class="what"><h3>POS Applications</h3><p>Several types of point-of-sale apps for retail and service businesses.</p></div>
+              <div class="meta mono">Built · Java, Kotlin, Android</div>
+            </li>
+            <li class="row">
+              <span class="n mono">08</span>
+              <div class="what"><h3>AI Gateway</h3><p>Backend work beyond my core mobile role. A TypeScript service on Cloudflare Workers that connects mobile apps to Grok and Google AI models and keeps API keys off the device.</p></div>
+              <div class="meta mono"><b>Backend</b>Built · TypeScript, Cloudflare Workers</div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="sec" id="skills">
+      <div class="wrap grid">
+        <h2 class="head mono"><span class="no">04</span> Skills</h2>
+        <div class="body">
+          <dl class="skills">
+            <div><dt class="mono">Mobile</dt><dd>Flutter, Dart, Android (Java, Kotlin), iOS build and release, BLoC, Provider, Riverpod, Clean Architecture, MVVM, push notifications, platform channels</dd></div>
+            <div><dt class="mono">APIs and data</dt><dd>REST, GraphQL, WebSockets, Firebase, SQLite, Room, offline caching</dd></div>
+            <div><dt class="mono">Payments</dt><dd>bKash, SSLCommerz, Stripe, Apple Pay, Google Pay, and local gateways across Africa, Europe and Mexico</dd></div>
+            <div><dt class="mono">AI and backend</dt><dd>Google ML Kit, Grok API, Google AI, TypeScript, Cloudflare Workers, MySQL, Laravel</dd></div>
+            <div><dt class="mono">Delivery</dt><dd>Team leadership, code review, mentoring, requirement analysis, estimation and planning, release management, Agile, CI/CD</dd></div>
+            <div><dt class="mono">Tools</dt><dd>Git and GitHub, Android Studio, Xcode, VS Code, Jira, Figma, Postman</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="sec" id="education">
+      <div class="wrap grid">
+        <h2 class="head mono"><span class="no">05</span> Education</h2>
+        <div class="body">
+          <ul class="edu">
+            <li><span class="mono">2017 — 2022</span><div><h3>B.Sc. in Computer Science and Engineering</h3><p>United International University</p></div></li>
+            <li><span class="mono">2014 — 2016</span><div><h3>Higher Secondary Certificate</h3><p>Naogaon Government College</p></div></li>
+            <li><span class="mono">2014</span><div><h3>Secondary School Certificate</h3><p>Gona High School</p></div></li>
+          </ul>
+          <p class="also mono">Also: HackerRank Gold Badge in Java · Native Android course, Shikhbe Sobai · Former Head of Blood Department, UIU Social Service Club</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="sec contact" id="contact">
+      <div class="wrap">
+        <p class="mono label"><span class="no">06</span> Contact</p>
+        <p class="invite">Hiring for a mobile role, or building a product that needs a strong mobile team? I would like to hear about it.</p>
+        <a class="mail" href="mailto:mdrakib.mri93@gmail.com">mdrakib.mri93@gmail.com <span aria-hidden="true">↗</span></a>
+        <ul class="links mono">
+          <li><a href="tel:+8801792924128">+88 01792924128</a></li>
+          <li><a href="https://www.linkedin.com/in/rakibul-islam-9078b1187/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://github.com/Rakibul25" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://drive.google.com/file/d/1UXehz6KqQdgjy03X8_ATK-Y42Bt8A2SX/view?usp=sharing" target="_blank" rel="noopener">CV ↗</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot mono">
+    <div class="wrap foot-inner">
+      <span>© <span id="year">2026</span> Rakibul Islam</span>
+      <a href="#top">Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
